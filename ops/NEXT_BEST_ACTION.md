@@ -1,4 +1,4 @@
-# NEXT BEST ACTION — 28 Nov 2026 12:19 EET
+# NEXT BEST ACTION — 29 Nov 2026 12:18 EET
 
 still zero payments, keep pointing Facebook at stokova.
 
